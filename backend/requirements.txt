@@ -1,0 +1,28 @@
+# --- Core ---
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+pydantic==2.9.2
+pydantic-settings==2.5.2
+email-validator==2.2.0
+
+# --- Database ---
+SQLAlchemy==2.0.34
+alembic==1.13.3
+psycopg[binary]==3.2.2
+
+# --- Data / ML ---
+pandas==2.2.3
+numpy==1.26.4
+scikit-learn==1.5.2
+joblib==1.4.2
+
+# --- RAG ---
+faiss-cpu==1.8.0.post1
+
+# --- Auth ---
+passlib[bcrypt]==1.7.4
+python-jose[cryptography]==3.3.0
+
+# --- HTTP ---
+httpx==0.27.2
+python-dotenv==1.0.1

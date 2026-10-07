@@ -1,0 +1,6 @@
+brand,model,price_inr,release_year,size_in,resolution,panel,refresh_hz,response_ms,brightness_nits,hdr,srgb_pct,dci_p3_pct,adaptive_sync,ports_json,scores_json,source
+LG,UltraGear 27GP850,27999,2023,27,1440p,IPS,165,1.0,400,HDR400,99,98,"G-SYNC Compatible","{""hdmi"":2,""dp"":1,""usb_c"":0}","{""gaming"":92,""productivity"":86,""color"":84,""value"":90}",seed
+Acer,Nitro XV272U,26999,2023,27,1440p,IPS,170,1.0,400,HDR400,99,95,FreeSync Premium,"{""hdmi"":2,""dp"":1,""usb_c"":0}","{""gaming"":88,""productivity"":82,""color"":80,""value"":88}",seed
+Gigabyte,M27Q,28499,2023,27,1440p,IPS,170,1.0,350,HDR400,98,92,FreeSync Premium,"{""hdmi"":2,""dp"":1,""usb_c"":1}","{""gaming"":86,""productivity"":84,""color"":82,""value"":86}",seed
+MSI,G273QF,28999,2023,27,1440p,IPS,165,1.0,400,HDR400,98,90,FreeSync Premium,"{""hdmi"":2,""dp"":1,""usb_c"":0}","{""gaming"":84,""productivity"":80,""color"":78,""value"":82}",seed
+LG,OLED 27GR95QE,99999,2023,27,1440p,OLED,240,0.03,1000,HDR10,100,98,G-SYNC,"{""hdmi"":2,""dp"":1,""usb_c"":0}","{""gaming"":98,""productivity"":82,""color"":96,""value"":72}",seed

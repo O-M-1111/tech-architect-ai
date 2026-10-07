@@ -1,0 +1,6 @@
+brand,model,price_inr,release_year,soc,ram_gb,storage_gb,display_in,resolution,refresh_hz,battery_mah,charging_w,rear_cam_mp,front_cam_mp,has_5g,os,weight_g,ip_rating,scores_json,source
+Nothing,Phone (2a),27999,2024,Dimensity 7200 Pro,8,128,6.7,1084x2412,120,5000,45,50,32,true,Android 14,190,IP54,"{""performance"":88,""camera"":85,""battery"":90,""display"":92}",seed
+OnePlus,Nord 4,29999,2024,Snapdragon 7+ Gen 3,8,128,6.74,1240x2772,120,5500,100,50,16,true,Android 14,199,IP65,"{""performance"":90,""camera"":84,""battery"":88,""display"":90}",seed
+iQOO,Neo 9 Pro,29999,2024,Snapdragon 8 Gen 2,8,128,6.78,1260x2800,144,5160,120,50,16,true,Android 14,199,IP64,"{""performance"":92,""camera"":82,""battery"":90,""display"":88}",seed
+Samsung,Galaxy A55,26999,2024,Exynos 1480,8,128,6.6,1080x2340,120,5000,25,50,32,true,Android 14,213,IP67,"{""performance"":76,""camera"":86,""battery"":82,""display"":84}",seed
+Google,Pixel 8a,49999,2024,Google Tensor G3,8,128,6.1,1080x2400,120,4492,18,64,13,true,Android 14,188,IP67,"{""performance"":82,""camera"":94,""battery"":84,""display"":86}",seed

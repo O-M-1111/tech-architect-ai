@@ -1,0 +1,19 @@
+component_type,brand,model,price_inr,tdp_w,performance_score,socket,cores,threads,base_clock_ghz,boost_clock_ghz,vram_gb,length_mm,recommended_psu_w,perf_1080p,perf_1440p,perf_4k,chipset,form_factor,ram_generation,ram_slots,max_ram_gb,generation,capacity_gb,speed_mhz,modules,interface,read_mbps,write_mbps,wattage,efficiency,modular,connectors_json,form_factor_support,max_gpu_length_mm,max_cooler_height_mm,type,socket_support,height_mm,tdp_rating_w,source
+cpu,AMD,Ryzen 5 7600X,20490,105,88,AM5,6,12,4.7,5.3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,seed
+cpu,AMD,Ryzen 7 7800X3D,36990,120,95,AM5,8,16,4.2,5.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,seed
+cpu,Intel,Core i5-13600K,26990,125,89,LGA1700,14,20,3.5,5.1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,seed
+gpu,NVIDIA,RTX 4060 Ti,35999,160,84,,,,,,8,244,550,86,68,42,,,,,,,,,,,,,,,,,,,,,,,,seed
+gpu,NVIDIA,RTX 4070,54999,200,91,,,,,,12,244,650,94,80,55,,,,,,,,,,,,,,,,,,,,,,,,seed
+gpu,NVIDIA,RTX 4070 Ti,79999,285,94,,,,,,12,305,750,98,88,68,,,,,,,,,,,,,,,,,,,,,,,,seed
+motherboard,MSI,B650M Gaming Plus WiFi,15990,,,AM5,,,,,,,,,,,B650,M-ATX,DDR5,4,128,,,,,,,,,,,,,,,,,,,seed
+motherboard,ASUS,PRIME Z790-P,22990,,,LGA1700,,,,,,,,,,,Z790,ATX,DDR5,4,128,,,,,,,,,,,,,,,,,,,seed
+ram,Corsair,Vengeance 32GB DDR5-6000,8899,,,,,,,,,,,,,,,,,,,DDR5,32,6000,2,,,,,,,,,,,,,,,seed
+ram,Corsair,Vengeance 16GB DDR5-5600,5499,,,,,,,,,,,,,,,,,,,DDR5,16,5600,2,,,,,,,,,,,,,,,seed
+storage,WD,Black SN850X 1TB,8999,,,,,,,,,,,,,,,,,,,,1000,,,NVMe,7300,6300,,,,,,,,,,,,seed
+storage,WD,Blue SN580 1TB,5499,,,,,,,,,,,,,,,,,,,,1000,,,NVMe,4150,4150,,,,,,,,,,,,seed
+psu,DeepCool,PF650 650W,5150,,,,,,,,,,,,,,,,,,,,,,,,,,650,80+ Bronze,Semi,"{""24pin"":1,""8pin_cpu"":1,""pcie_8pin"":2}",,,,,,,,seed
+psu,Corsair,RM750e 750W,8499,,,,,,,,,,,,,,,,,,,,,,,,,,750,80+ Gold,Full,"{""24pin"":1,""8pin_cpu"":2,""pcie_8pin"":4}",,,,,,,,seed
+case,Ant Esports,ICE-320,4200,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,ATX/M-ATX/Mini-ITX,330,160,,,,,seed
+case,Corsair,4000D Airflow,7999,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,ATX/M-ATX/Mini-ITX,360,170,,,,,seed
+cooler,DeepCool,AK400,2160,0,80,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,air,"AM5, AM4, LGA1700",155,220,seed
+cooler,NZXT,Kraken 240,11999,0,88,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,aio,"AM5, AM4, LGA1700",,280,seed

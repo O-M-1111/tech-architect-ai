@@ -1,0 +1,6 @@
+brand,model,price_inr,release_year,type,channels,output_w,freq_response,bluetooth,wifi,aux,optical,hdmi_arc,has_subwoofer,room_size,scores_json,source
+Marshall,Acton III,19999,2022,Home,2.0,60,45Hz-20kHz,true,false,true,false,false,false,Medium,"{""music"":94,""movie"":82,""gaming"":78,""bass"":86,""value"":84}",seed
+JBL,Charge 5,14999,2021,Portable,2.0,40,60Hz-20kHz,true,false,false,false,false,false,Small,"{""music"":84,""movie"":74,""gaming"":70,""bass"":88,""value"":90}",seed
+Sony,SRS-XG300,16990,2022,Portable,2.0,50,55Hz-20kHz,true,false,true,false,false,false,Medium,"{""music"":86,""movie"":82,""gaming"":76,""bass"":84,""value"":84}",seed
+Marshall,Stanmore III,34999,2022,Home,2.0,80,45Hz-20kHz,true,false,true,false,false,false,Medium,"{""music"":95,""movie"":88,""gaming"":82,""bass"":90,""value"":78}",seed
+Sony,HT-S2000,39990,2023,Soundbar,3.1,250,40Hz-20kHz,true,false,false,true,true,true,Large,"{""music"":84,""movie"":94,""gaming"":86,""bass"":92,""value"":84}",seed

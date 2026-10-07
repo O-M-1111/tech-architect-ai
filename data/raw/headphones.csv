@@ -1,0 +1,6 @@
+brand,model,price_inr,release_year,connection,driver_mm,has_anc,battery_h,codec,latency_ms,mic_quality,weight_g,freq_response,scores_json,source
+Sony,WH-CH720N,7990,2023,Wireless,30,true,35,AAC/SBC,150,80,192,20Hz-20kHz,"{""gaming"":78,""music"":88,""anc"":85,""mic"":80,""comfort"":92}",seed
+Razer,BlackShark V2,8499,2023,Wired,50,false,0,THX Spatial,40,88,262,12Hz-28kHz,"{""gaming"":94,""music"":78,""anc"":30,""mic"":88,""comfort"":90}",seed
+JBL,Tune 770NC,7999,2023,Wireless,40,true,70,AAC/SBC,180,76,220,20Hz-20kHz,"{""gaming"":72,""music"":86,""anc"":82,""mic"":76,""comfort"":88}",seed
+HyperX,Cloud III,8990,2023,Wired,53,false,0,DTS Spatial,35,90,320,10Hz-21kHz,"{""gaming"":92,""music"":80,""anc"":25,""mic"":90,""comfort"":94}",seed
+Sony,WH-1000XM5,29990,2022,Wireless,30,true,30,LDAC/AAC/SBC,140,84,250,4Hz-40kHz,"{""gaming"":82,""music"":94,""anc"":96,""mic"":88,""comfort"":94}",seed

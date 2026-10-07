@@ -1,0 +1,9 @@
+cpu_brand,cpu_model,gpu_brand,gpu_model,resolution,game,fps,source
+AMD,Ryzen 5 7600X,NVIDIA,RTX 4060 Ti,1080p,Cyberpunk 2077,98,illustrative
+AMD,Ryzen 5 7600X,NVIDIA,RTX 4060 Ti,1440p,Cyberpunk 2077,68,illustrative
+AMD,Ryzen 5 7600X,NVIDIA,RTX 4070,1080p,Cyberpunk 2077,132,illustrative
+AMD,Ryzen 5 7600X,NVIDIA,RTX 4070,1440p,Cyberpunk 2077,92,illustrative
+AMD,Ryzen 7 7800X3D,NVIDIA,RTX 4070 Ti,1440p,Cyberpunk 2077,118,illustrative
+AMD,Ryzen 7 7800X3D,NVIDIA,RTX 4070 Ti,4K,Cyberpunk 2077,64,illustrative
+Intel,Core i5-13600K,NVIDIA,RTX 4060 Ti,1080p,Cyberpunk 2077,96,illustrative
+Intel,Core i5-13600K,NVIDIA,RTX 4070,1440p,Cyberpunk 2077,90,illustrative
