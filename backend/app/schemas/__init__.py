@@ -14,6 +14,12 @@ from app.schemas.compatibility import (
     CompatibilityRuleOut,
     RuleResult,
 )
+from app.schemas.optimization import (
+    BuildComponentOut,
+    BuildOut,
+    OptimizationRequest,
+    OptimizationResponse,
+)
 
 __all__ = [
     "Envelope", "ErrorDetail", "ErrorEnvelope",
@@ -24,4 +30,6 @@ __all__ = [
     "RecommendationResult", "ScoreContribution",
     "CompatibilityCheckRequest", "CompatibilityCheckResponse",
     "CompatibilityRuleOut", "RuleResult",
+    "BuildComponentOut", "BuildOut",
+    "OptimizationRequest", "OptimizationResponse",
 ]
