@@ -1,11 +1,11 @@
-# PC Architect AI
+# Tech Architect AI
 
 An AI-powered intelligent PC building and consumer electronics recommendation
 platform. Final-year B.E./B.Tech major project.
 
 > **Honesty note:** this project is explicit about what is AI and what is not.
 > The recommendation, compatibility, optimization, and bottleneck engines are
-> **deterministic** — rule-based, weighted scoring, or constrained
+> **deterministic** â€” rule-based, weighted scoring, or constrained
 > enumeration. The AI layer is the LLM assistant (optional) and the ML
 > performance predictor (gated on real data).
 

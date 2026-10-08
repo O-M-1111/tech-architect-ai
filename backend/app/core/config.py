@@ -1,4 +1,4 @@
-﻿from functools import lru_cache
+from functools import lru_cache
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
 
@@ -6,7 +6,7 @@ class Settings(BaseSettings):
     model_config = SettingsConfigDict(env_file=".env", extra="ignore")
 
     app_env: str = "development"
-    app_name: str = "PC Architect AI"
+    app_name: str = "Tech Architect AI"
     log_level: str = "INFO"
 
     database_url: str = "postgresql+psycopg://pcai:pcai_dev_pw@localhost:5432/pc_architect_ai"

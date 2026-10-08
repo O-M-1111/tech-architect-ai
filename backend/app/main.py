@@ -1,4 +1,4 @@
-﻿import logging
+import logging
 from contextlib import asynccontextmanager
 
 from fastapi import FastAPI
@@ -18,11 +18,11 @@ async def lifespan(app: FastAPI):
     setup_logging()
     s = get_settings()
     logger.info(
-        "PC Architect AI starting | env=%s | cors=%s",
+        "Tech Architect AI starting | env=%s | cors=%s",
         s.app_env, s.cors_origins,
     )
     yield
-    logger.info("PC Architect AI shutting down")
+    logger.info("Tech Architect AI shutting down")
 
 
 def create_app() -> FastAPI:
@@ -31,7 +31,7 @@ def create_app() -> FastAPI:
     app = FastAPI(
         title=settings.app_name,
         version="0.1.0",
-        description="PC Architect AI - API (Phase 10 read endpoints).",
+        description="Tech Architect AI - API (Phase 10 read endpoints).",
         lifespan=lifespan,
         docs_url="/api/docs",
         openapi_url="/api/openapi.json",
