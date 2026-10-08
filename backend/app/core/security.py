@@ -1,8 +1,8 @@
-﻿import logging
+import logging
 from datetime import datetime, timedelta, timezone
 from typing import Any
 
-from jose import JWTError, jwt
+import jwt
 from passlib.context import CryptContext
 
 from app.core.config import get_settings
@@ -56,7 +56,7 @@ def decode_access_token(token: str) -> dict[str, Any]:
     s = get_settings()
     try:
         return jwt.decode(token, s.jwt_secret_key, algorithms=[s.jwt_algorithm])
-    except JWTError as exc:
+    except jwt.PyJWTError as exc:
         raise InvalidTokenError("Invalid or expired token") from exc
 
 
