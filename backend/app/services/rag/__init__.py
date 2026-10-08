@@ -1,8 +1,3 @@
-class _StubRagService:
-    def is_ready(self) -> bool:
-        return False
-    def search(self, query, k=None):
-        return []
+from app.services.rag.service import service
 
-
-service = _StubRagService()
+__all__ = ["service"]

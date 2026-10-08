@@ -9,6 +9,7 @@ from app.routes.optimization import router as optimization_router
 from app.routes.pc_components import router as pc_components_router
 from app.routes.performance import router as performance_router
 from app.routes.products import router as products_router
+from app.routes.rag import router as rag_router
 from app.routes.recommendation import router as recommendation_router
 
 api_router = APIRouter()
@@ -22,3 +23,4 @@ api_router.include_router(optimization_router, tags=["optimization"])
 api_router.include_router(performance_router, tags=["performance"])
 api_router.include_router(bottleneck_router, tags=["bottleneck"])
 api_router.include_router(assistant_router, tags=["assistant"])
+api_router.include_router(rag_router, tags=["rag"])

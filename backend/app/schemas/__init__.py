@@ -43,6 +43,13 @@ from app.schemas.assistant import (
     KnowledgeExcerpt,
     RetrievedFact,
 )
+from app.schemas.rag import (
+    RagChunk,
+    RagReindexResponse,
+    RagSearchRequest,
+    RagSearchResponse,
+    RagStatusResponse,
+)
 
 __all__ = [
     "Envelope", "ErrorDetail", "ErrorEnvelope",
@@ -61,4 +68,6 @@ __all__ = [
     "BottleneckRequest", "BottleneckResponse", "Factor",
     "AssistantAnswer", "AssistantAskRequest", "AssistantContext",
     "Citation", "KnowledgeExcerpt", "RetrievedFact",
+    "RagChunk", "RagReindexResponse", "RagSearchRequest",
+    "RagSearchResponse", "RagStatusResponse",
 ]
