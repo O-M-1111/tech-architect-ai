@@ -1,4 +1,4 @@
-﻿from typing import Generator
+from typing import Generator
 
 from fastapi import Depends
 from fastapi.security import HTTPAuthorizationCredentials, HTTPBearer

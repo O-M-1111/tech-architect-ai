@@ -1,4 +1,4 @@
-﻿from dataclasses import dataclass, field
+from dataclasses import dataclass, field
 from typing import Any
 
 from sqlalchemy import select
@@ -84,4 +84,33 @@ def load_build_parts(db: Session, component_ids: list[int]) -> dict[str, LoadedP
             f"PC component id(s) not found: {missing}",
             details=[{"unresolved_ids": missing}],
         )
+    return out
+
+
+def load_candidates_by_type(db: Session, component_type: str) -> list[LoadedPart]:
+    spec_model = SPEC_TABLE.get(component_type)
+    if not spec_model:
+        return []
+
+    rows = db.execute(
+        select(PCComponent, Product, spec_model)
+        .join(Product, PCComponent.product_id == Product.id)
+        .join(spec_model, spec_model.pc_component_id == PCComponent.id)
+        .where(PCComponent.component_type == component_type)
+    ).all()
+
+    out: list[LoadedPart] = []
+    for comp, product, spec in rows:
+        spec_dict = {c.name: getattr(spec, c.name) for c in spec.__table__.columns}
+        out.append(LoadedPart(
+            component_type=comp.component_type,
+            pc_component_id=comp.id,
+            product_id=product.id,
+            brand=product.brand,
+            model=product.model,
+            price=float(product.price_inr),
+            tdp_w=comp.tdp_w,
+            performance_score=float(comp.performance_score) if comp.performance_score is not None else None,
+            spec=spec_dict,
+        ))
     return out
