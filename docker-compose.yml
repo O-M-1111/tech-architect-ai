@@ -21,8 +21,63 @@ services:
     networks:
       - pcai
 
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: pcai_backend
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      APP_ENV: ${APP_ENV:-development}
+      LOG_LEVEL: ${LOG_LEVEL:-INFO}
+      DATABASE_URL: ${DATABASE_URL:-postgresql+psycopg://pcai:pcai_dev_pw@db:5432/pc_architect_ai}
+      JWT_SECRET_KEY: ${JWT_SECRET_KEY:-change-me-in-env}
+      JWT_ALGORITHM: ${JWT_ALGORITHM:-HS256}
+      JWT_EXPIRES_MINUTES: ${JWT_EXPIRES_MINUTES:-1440}
+      CORS_ORIGINS: ${CORS_ORIGINS:-http://localhost:8080,http://localhost:5173}
+      ALLOWED_HOSTS: ${ALLOWED_HOSTS:-localhost,127.0.0.1,backend,frontend}
+      HTTPS_ONLY: ${HTTPS_ONLY:-false}
+      SEED_ON_BOOT: ${SEED_ON_BOOT:-true}
+      UVICORN_WORKERS: ${UVICORN_WORKERS:-2}
+      LLM_PROVIDER: ${LLM_PROVIDER:-none}
+      LLM_API_KEY: ${LLM_API_KEY:-}
+      LLM_MODEL: ${LLM_MODEL:-gpt-4o-mini}
+      EMBEDDING_PROVIDER: ${EMBEDDING_PROVIDER:-deterministic}
+      EMBEDDING_DIM: ${EMBEDDING_DIM:-256}
+      KNOWLEDGE_BASE_DIR: /app/knowledge_base
+      RAG_ARTIFACTS_DIR: /app/artifacts/rag
+      RETRIEVAL_TOP_K: ${RETRIEVAL_TOP_K:-4}
+      RETRIEVAL_MIN_SCORE: ${RETRIEVAL_MIN_SCORE:-0.20}
+    volumes:
+      - ./data/knowledge_base:/app/knowledge_base:ro
+      - pcai_artifacts:/app/artifacts
+    ports:
+      - "8000:8000"
+    networks:
+      - pcai
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+      args:
+        VITE_API_URL: /api
+    container_name: pcai_frontend
+    restart: unless-stopped
+    depends_on:
+      backend:
+        condition: service_healthy
+    ports:
+      - "8080:80"
+    networks:
+      - pcai
+
 volumes:
   pcai_pgdata:
+  pcai_artifacts:
 
 networks:
   pcai:
