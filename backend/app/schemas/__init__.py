@@ -35,6 +35,14 @@ from app.schemas.bottleneck import (
     BottleneckResponse,
     Factor,
 )
+from app.schemas.assistant import (
+    AssistantAnswer,
+    AssistantAskRequest,
+    AssistantContext,
+    Citation,
+    KnowledgeExcerpt,
+    RetrievedFact,
+)
 
 __all__ = [
     "Envelope", "ErrorDetail", "ErrorEnvelope",
@@ -51,4 +59,6 @@ __all__ = [
     "MLPredictRequest", "MLPredictResponse", "MLStatusResponse", "MLTrainResponse",
     "PerformanceEstimateRequest", "PerformanceEstimateResponse",
     "BottleneckRequest", "BottleneckResponse", "Factor",
+    "AssistantAnswer", "AssistantAskRequest", "AssistantContext",
+    "Citation", "KnowledgeExcerpt", "RetrievedFact",
 ]

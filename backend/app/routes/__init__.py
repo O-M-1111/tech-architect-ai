@@ -1,5 +1,6 @@
 from fastapi import APIRouter
 
+from app.routes.assistant import router as assistant_router
 from app.routes.bottleneck import router as bottleneck_router
 from app.routes.categories import router as categories_router
 from app.routes.compatibility import router as compatibility_router
@@ -20,3 +21,4 @@ api_router.include_router(compatibility_router, tags=["compatibility"])
 api_router.include_router(optimization_router, tags=["optimization"])
 api_router.include_router(performance_router, tags=["performance"])
 api_router.include_router(bottleneck_router, tags=["bottleneck"])
+api_router.include_router(assistant_router, tags=["assistant"])
