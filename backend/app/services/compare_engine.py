@@ -12,8 +12,9 @@ from sqlalchemy.orm import Session
 
 from app.core.errors import BadRequestError
 from app.models import (
-    CPU, Case, Cooler, GPU, Headphone, Monitor, Motherboard, PCComponent, PSU,
-    Product, ProductCategory, RAMKit, Smartphone, Speaker, StorageDevice, TV,
+    CPU, Case, Cooler, GPU, Headphone, Keyboard, Laptop, Monitor, Motherboard,
+    Mouse, PCComponent, PSU, Product, ProductCategory, RAMKit, Smartphone,
+    Speaker, StorageDevice, TV,
 )
 
 logger = logging.getLogger(__name__)
@@ -25,6 +26,9 @@ SPEC_TABLE_BY_SLUG = {
     "headphone": Headphone,
     "speaker": Speaker,
     "tv": TV,
+    "laptop": Laptop,
+    "keyboard": Keyboard,
+    "mouse": Mouse,
 }
 
 SPEC_TABLE_BY_PC_TYPE = {
@@ -74,6 +78,26 @@ METRIC_CONFIGS: dict[str, list[dict[str, Any]]] = {
         {"key": "size_in", "column": "size_in", "label": "Size", "unit": "in", "higher_is_better": True},
         {"key": "refresh_hz", "column": "refresh_hz", "label": "Refresh Rate", "unit": "Hz", "higher_is_better": True},
         {"key": "brightness_nits", "column": "brightness_nits", "label": "Brightness", "unit": "nits", "higher_is_better": True},
+    ],
+    "laptop": [
+        {"key": "price", "column": "price_inr", "label": "Price", "unit": "Rs", "higher_is_better": False, "source": "product"},
+        {"key": "ram_gb", "column": "ram_gb", "label": "RAM", "unit": "GB", "higher_is_better": True},
+        {"key": "storage_gb", "column": "storage_gb", "label": "Storage", "unit": "GB", "higher_is_better": True},
+        {"key": "refresh_hz", "column": "refresh_hz", "label": "Refresh Rate", "unit": "Hz", "higher_is_better": True},
+        {"key": "battery_wh", "column": "battery_wh", "label": "Battery", "unit": "Wh", "higher_is_better": True},
+        {"key": "weight_kg", "column": "weight_kg", "label": "Weight", "unit": "kg", "higher_is_better": False},
+    ],
+    "keyboard": [
+        {"key": "price", "column": "price_inr", "label": "Price", "unit": "Rs", "higher_is_better": False, "source": "product"},
+        {"key": "battery_h", "column": "battery_h", "label": "Battery", "unit": "h", "higher_is_better": True},
+        {"key": "weight_g", "column": "weight_g", "label": "Weight", "unit": "g", "higher_is_better": False},
+    ],
+    "mouse": [
+        {"key": "price", "column": "price_inr", "label": "Price", "unit": "Rs", "higher_is_better": False, "source": "product"},
+        {"key": "max_dpi", "column": "max_dpi", "label": "Max DPI", "unit": "DPI", "higher_is_better": True},
+        {"key": "polling_hz", "column": "polling_hz", "label": "Polling Rate", "unit": "Hz", "higher_is_better": True},
+        {"key": "weight_g", "column": "weight_g", "label": "Weight", "unit": "g", "higher_is_better": False},
+        {"key": "battery_h", "column": "battery_h", "label": "Battery", "unit": "h", "higher_is_better": True},
     ],
     "pc:cpu": [
         {"key": "price", "column": "price_inr", "label": "Price", "unit": "Rs", "higher_is_better": False, "source": "product"},

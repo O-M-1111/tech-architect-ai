@@ -10,7 +10,7 @@ export default {
         'fg-primary':  'rgb(var(--c-fg-primary) / <alpha-value>)',
         'fg-muted':    'rgb(var(--c-fg-muted) / <alpha-value>)',
         accent: {
-          primary:   '#8B5CF6',
+          primary:   '#5E6AD2',
           secondary: '#22D3EE',
         },
       },
@@ -19,9 +19,9 @@ export default {
         display: ['"Space Grotesk"', 'Inter', 'sans-serif'],
       },
       boxShadow: {
-        glow: '0 0 24px rgba(139, 92, 246, 0.25)',
-        'glow-cyan': '0 0 24px rgba(34, 211, 238, 0.2)',
-        card: '0 8px 32px rgba(0,0,0,0.35)',
+        glow: '0 0 0 1px rgb(94 106 210 / 0.30), 0 2px 12px rgb(94 106 210 / 0.12)',
+        'glow-cyan': '0 0 0 1px rgb(34 211 238 / 0.25)',
+        card: '0 4px 24px rgba(0,0,0,0.25)',
       },
     },
   },

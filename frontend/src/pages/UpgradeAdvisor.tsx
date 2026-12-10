@@ -86,7 +86,7 @@ export function UpgradeAdvisor() {
                       {upgrade.data.current_build.verdict}
                     </Badge>
                     <span className="text-xs text-fg-muted">
-                      {fmt(Number(upgrade.data.current_build.total_price_inr))} ? {upgrade.data.current_build.component_count} components
+                      {fmt(Number(upgrade.data.current_build.total_price_inr))} · {upgrade.data.current_build.component_count} components
                     </span>
                   </div>
                   <p className="text-sm text-fg-muted">{upgrade.data.current_build.summary}</p>
@@ -103,7 +103,7 @@ export function UpgradeAdvisor() {
                             <span className="text-sm font-semibold">{o.candidate_brand} {o.candidate_model}</span>
                           </div>
                           <div className="mt-1 text-xs text-fg-muted">
-                            From {o.current_brand} {o.current_model} ? {fmt(Number(o.current_price_inr))} ? {fmt(Number(o.candidate_price_inr))}
+                            From {o.current_brand} {o.current_model} · {fmt(Number(o.current_price_inr))} → {fmt(Number(o.candidate_price_inr))}
                           </div>
                           <p className="mt-2 text-xs text-fg-muted">{o.rationale}</p>
                         </div>

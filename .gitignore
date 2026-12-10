@@ -1,6 +1,6 @@
 # Python
 __pycache__/
-*.pyc
+*.py[cod]
 .venv/
 venv/
 .env
@@ -11,21 +11,15 @@ venv/
 node_modules/
 dist/
 .vite/
-*.log
-
-# OS
-.DS_Store
-Thumbs.db
-
-# Project
-backend/artifacts/
-backend/audit/
-backend/.pytest_cache/
-backend/.coverage
-backend/htmlcov/
-backend/coverage.xml
-backend/.mypy_cache/
 
 # IDE
 .vscode/
-.idea/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Generated files
+.coverage
+*.tsbuildinfo
+backend/artifacts/

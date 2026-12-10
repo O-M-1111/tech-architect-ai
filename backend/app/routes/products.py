@@ -13,8 +13,9 @@ router = APIRouter()
 @router.get("/products")
 def list_products(
     request: Request,
-    category: str | None = Query(None, description="Category slug: pc, smartphone, monitor, headphone, speaker, tv"),
+    category: str | None = Query(None, description="Category slug: pc, smartphone, monitor, headphone, speaker, tv, laptop, keyboard, mouse"),
     brand: str | None = Query(None),
+    search: str | None = Query(None, min_length=1, max_length=80, description="Case-insensitive match on brand or model"),
     price_min: Decimal | None = Query(None, ge=0),
     price_max: Decimal | None = Query(None, ge=0),
     limit: int = Query(50, ge=1, le=200),
@@ -25,6 +26,7 @@ def list_products(
         db,
         category_slug=category,
         brand=brand,
+        search=search,
         price_min=price_min,
         price_max=price_max,
         limit=limit,

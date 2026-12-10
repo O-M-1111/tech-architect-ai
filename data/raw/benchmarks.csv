@@ -7,3 +7,18 @@ AMD,Ryzen 7 7800X3D,NVIDIA,RTX 4070 Ti,1440p,Cyberpunk 2077,118,illustrative
 AMD,Ryzen 7 7800X3D,NVIDIA,RTX 4070 Ti,4K,Cyberpunk 2077,64,illustrative
 Intel,Core i5-13600K,NVIDIA,RTX 4060 Ti,1080p,Cyberpunk 2077,96,illustrative
 Intel,Core i5-13600K,NVIDIA,RTX 4070,1440p,Cyberpunk 2077,90,illustrative
+AMD,Ryzen 5 7600,NVIDIA,RTX 4060,1080p,Cyberpunk 2077,82,illustrative
+AMD,Ryzen 5 7600,NVIDIA,RTX 4060,1440p,Cyberpunk 2077,56,illustrative
+AMD,Ryzen 5 5600,NVIDIA,RTX 3050 6GB,1080p,Cyberpunk 2077,48,illustrative
+AMD,Ryzen 7 5700X3D,AMD,RX 7800 XT,1440p,Cyberpunk 2077,88,illustrative
+AMD,Ryzen 7 7800X3D,NVIDIA,RTX 4070 Super,1440p,Cyberpunk 2077,104,illustrative
+AMD,Ryzen 7 7800X3D,AMD,RX 7900 XTX,4K,Cyberpunk 2077,82,illustrative
+Intel,Core i5-14600K,NVIDIA,RTX 4070 Super,1440p,Cyberpunk 2077,100,illustrative
+Intel,Core i7-14700K,NVIDIA,RTX 4080 Super,4K,Cyberpunk 2077,92,illustrative
+AMD,Ryzen 7 9700X,AMD,RX 7800 XT,1440p,Cyberpunk 2077,90,illustrative
+AMD,Ryzen 9 7950X,NVIDIA,RTX 4090,4K,Cyberpunk 2077,118,illustrative
+Intel,Core i5-12400F,AMD,RX 7600,1080p,Cyberpunk 2077,72,illustrative
+AMD,Ryzen 9 9950X,NVIDIA,RTX 4090,4K,Cyberpunk 2077,120,illustrative
+AMD,Ryzen 7 7800X3D,NVIDIA,RTX 4070 Super,1440p,Counter-Strike 2,380,illustrative
+AMD,Ryzen 5 7600X,NVIDIA,RTX 4060 Ti,1080p,Counter-Strike 2,320,illustrative
+AMD,Ryzen 5 5600,NVIDIA,RTX 3050 6GB,1080p,Counter-Strike 2,180,illustrative

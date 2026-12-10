@@ -8,10 +8,10 @@ import { useCompare, useProducts } from '@/hooks/api';
 import type { CompareResponse } from '@/hooks/api';
 import { cn } from '@/utils/cn';
 
-const CATEGORIES = ['smartphone', 'monitor', 'headphone', 'speaker', 'tv'] as const;
+const CATEGORIES = ['smartphone', 'laptop', 'monitor', 'keyboard', 'mouse', 'headphone', 'speaker', 'tv'] as const;
 
 const fmt = (n: number | string | boolean | null) => {
-  if (n === null) return '?';
+  if (n === null) return '—';
   if (typeof n === 'boolean') return n ? 'Yes' : 'No';
   if (typeof n === 'number') return n.toLocaleString('en-IN');
   return String(n);
@@ -39,7 +39,7 @@ export function CompareProducts() {
           <GitCompare size={14} className="text-accent-secondary" /> Compare Products
         </div>
         <h1 className="mt-2 font-display text-2xl font-bold tracking-tight md:text-3xl">Side-by-side comparison</h1>
-        <p className="mt-1 text-sm text-fg-muted">Pick 2?4 products from the same category. Normalization is scoped to your selected set.</p>
+        <p className="mt-1 text-sm text-fg-muted">Pick 2–4 products from the same category. Normalization is scoped to your selected set.</p>
       </header>
 
       <div className="flex flex-wrap items-center gap-2">
@@ -94,7 +94,7 @@ export function CompareProducts() {
             isError={compare.isError}
             error={compare.error}
             empty={!compare.data}
-            emptyNode={<EmptyState icon={GitCompare} title="Select 2?4 products" hint="The comparison table will appear here." />}
+            emptyNode={<EmptyState icon={GitCompare} title="Select 2–4 products" hint="The comparison table will appear here." />}
           >
             {compare.data && <CompareTable data={compare.data} />}
           </QueryBoundary>

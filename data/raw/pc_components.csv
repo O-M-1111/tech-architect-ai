@@ -11,9 +11,75 @@ ram,Corsair,Vengeance 32GB DDR5-6000,8899,,,,,,,,,,,,,,,,,,,DDR5,32,6000,2,,,,,,
 ram,Corsair,Vengeance 16GB DDR5-5600,5499,,,,,,,,,,,,,,,,,,,DDR5,16,5600,2,,,,,,,,,,,,,,,seed
 storage,WD,Black SN850X 1TB,8999,,,,,,,,,,,,,,,,,,,,1000,,,NVMe,7300,6300,,,,,,,,,,,,seed
 storage,WD,Blue SN580 1TB,5499,,,,,,,,,,,,,,,,,,,,1000,,,NVMe,4150,4150,,,,,,,,,,,,seed
-psu,DeepCool,PF650 650W,5150,,,,,,,,,,,,,,,,,,,,,,,,,,650,80+ Bronze,Semi,"{""24pin"":1,""8pin_cpu"":1,""pcie_8pin"":2}",,,,,,,,seed
+psu,DeepCool,PF650 650W,5150,,,,,,,,,,,,,,,,,,,,,,,,,,650,80+ Standard,Semi,"{""24pin"":1,""8pin_cpu"":1,""pcie_8pin"":2}",,,,,,,,seed
 psu,Corsair,RM750e 750W,8499,,,,,,,,,,,,,,,,,,,,,,,,,,750,80+ Gold,Full,"{""24pin"":1,""8pin_cpu"":2,""pcie_8pin"":4}",,,,,,,,seed
-case,Ant Esports,ICE-320,4200,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,ATX/M-ATX/Mini-ITX,330,160,,,,,seed
+case,Ant Esports,ICE-320TG,4200,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,ATX/M-ATX/Mini-ITX,265,160,,,,,seed
 case,Corsair,4000D Airflow,7999,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,ATX/M-ATX/Mini-ITX,360,170,,,,,seed
 cooler,DeepCool,AK400,2160,0,80,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,air,"AM5, AM4, LGA1700",155,220,seed
 cooler,NZXT,Kraken 240,11999,0,88,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,aio,"AM5, AM4, LGA1700",,280,seed
+cpu,AMD,Ryzen 5 5600,11490,65,74,AM4,6,12,3.5,4.4,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,seed
+cpu,AMD,Ryzen 7 5700X3D,17990,105,84,AM4,8,16,3.0,4.1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,seed
+cpu,AMD,Ryzen 5 7600,17490,65,86,AM5,6,12,3.8,5.1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,seed
+cpu,AMD,Ryzen 7 7700,24490,65,90,AM5,8,16,3.8,5.3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,seed
+cpu,AMD,Ryzen 9 7900X,33990,170,95,AM5,12,24,4.7,5.6,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,seed
+cpu,AMD,Ryzen 9 7950X,46990,170,98,AM5,16,32,4.5,5.7,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,seed
+cpu,AMD,Ryzen 7 9700X,30990,65,92,AM5,8,16,3.8,5.5,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,seed
+cpu,AMD,Ryzen 9 9950X,56990,170,99,AM5,16,32,4.3,5.7,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,seed
+cpu,AMD,Ryzen 5 8600G,15990,65,78,AM5,6,12,4.3,5.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,seed
+cpu,Intel,Core i3-12100F,6490,58,62,LGA1700,4,8,3.3,4.3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,seed
+cpu,Intel,Core i5-12400F,9990,65,74,LGA1700,6,12,2.5,4.4,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,seed
+cpu,Intel,Core i5-14600K,27490,125,90,LGA1700,14,20,3.5,5.3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,seed
+cpu,Intel,Core i7-14700K,39990,125,95,LGA1700,20,28,3.4,5.6,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,seed
+cpu,Intel,Core i9-14900K,51990,125,98,LGA1700,24,32,3.2,6.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,seed
+gpu,NVIDIA,RTX 3050 6GB,15490,70,52,,,,,,6,200,450,52,38,20,,,,,,,,,,,,,,,,,,,,,,,,seed
+gpu,NVIDIA,RTX 4060,26990,115,78,,,,,,8,244,550,78,58,34,,,,,,,,,,,,,,,,,,,,,,,,seed
+gpu,AMD,RX 7600,23990,165,74,,,,,,8,204,550,74,55,32,,,,,,,,,,,,,,,,,,,,,,,,seed
+gpu,Intel,Arc A750,19990,225,70,,,,,,8,267,650,72,54,32,,,,,,,,,,,,,,,,,,,,,,,,seed
+gpu,AMD,RX 7700 XT,37990,245,86,,,,,,12,267,700,86,68,42,,,,,,,,,,,,,,,,,,,,,,,,seed
+gpu,AMD,RX 7800 XT,44990,263,90,,,,,,16,267,750,90,74,48,,,,,,,,,,,,,,,,,,,,,,,,seed
+gpu,NVIDIA,RTX 4070 Super,52990,220,92,,,,,,12,244,650,92,78,52,,,,,,,,,,,,,,,,,,,,,,,,seed
+gpu,AMD,RX 7900 GRE,52990,260,93,,,,,,16,267,750,93,79,54,,,,,,,,,,,,,,,,,,,,,,,,seed
+gpu,NVIDIA,RTX 4070 Ti Super,74990,285,96,,,,,,16,305,750,97,86,64,,,,,,,,,,,,,,,,,,,,,,,,seed
+gpu,NVIDIA,RTX 4080 Super,94990,320,98,,,,,,16,305,850,100,95,78,,,,,,,,,,,,,,,,,,,,,,,,seed
+gpu,AMD,RX 7900 XTX,84990,355,98,,,,,,24,287,850,99,93,74,,,,,,,,,,,,,,,,,,,,,,,,seed
+gpu,NVIDIA,RTX 4090,189990,450,100,,,,,,24,304,1000,100,100,95,,,,,,,,,,,,,,,,,,,,,,,,seed
+motherboard,MSI,PRO B650M-A WiFi,13490,,,AM5,,,,,,,,,,,B650,M-ATX,DDR5,4,128,,,,,,,,,,,,,,,,,,,seed
+motherboard,Gigabyte,B650 AORUS Elite AX,18990,,,AM5,,,,,,,,,,,B650,ATX,DDR5,4,128,,,,,,,,,,,,,,,,,,,seed
+motherboard,ASUS,TUF Gaming X670E-Plus WiFi,28990,,,AM5,,,,,,,,,,,X670E,ATX,DDR5,4,128,,,,,,,,,,,,,,,,,,,seed
+motherboard,MSI,MAG B550M Mortar WiFi,11490,,,AM4,,,,,,,,,,,B550,M-ATX,DDR4,4,128,,,,,,,,,,,,,,,,,,,seed
+motherboard,ASUS,TUF Gaming B550-Plus,12490,,,AM4,,,,,,,,,,,B550,ATX,DDR4,4,128,,,,,,,,,,,,,,,,,,,seed
+motherboard,Gigabyte,B760M DS3H,11490,,,LGA1700,,,,,,,,,,,B760,M-ATX,DDR5,4,128,,,,,,,,,,,,,,,,,,,seed
+motherboard,MSI,MAG B760 Tomahawk WiFi,19490,,,LGA1700,,,,,,,,,,,B760,ATX,DDR5,4,128,,,,,,,,,,,,,,,,,,,seed
+motherboard,ASUS,ROG Strix Z790-E Gaming WiFi,41990,,,LGA1700,,,,,,,,,,,Z790,ATX,DDR5,4,128,,,,,,,,,,,,,,,,,,,seed
+motherboard,MSI,PRO H610M-E DDR4,6790,,,LGA1700,,,,,,,,,,,H610,M-ATX,DDR4,2,64,,,,,,,,,,,,,,,,,,,seed
+ram,Corsair,Vengeance LPX 16GB DDR4-3200,3490,,,,,,,,,,,,,,,,,,,DDR4,16,3200,2,,,,,,,,,,,,,,,seed
+ram,G.Skill,Ripjaws V 32GB DDR4-3600,6290,,,,,,,,,,,,,,,,,,,DDR4,32,3600,2,,,,,,,,,,,,,,,seed
+ram,G.Skill,Trident Z5 Neo 32GB DDR5-6000,10990,,,,,,,,,,,,,,,,,,,DDR5,32,6000,2,,,,,,,,,,,,,,,seed
+ram,Kingston,Fury Beast 16GB DDR5-5200,4690,,,,,,,,,,,,,,,,,,,DDR5,16,5200,2,,,,,,,,,,,,,,,seed
+ram,G.Skill,Trident Z5 RGB 64GB DDR5-6400,19990,,,,,,,,,,,,,,,,,,,DDR5,64,6400,2,,,,,,,,,,,,,,,seed
+ram,Crucial,32GB DDR5-5600,7790,,,,,,,,,,,,,,,,,,,DDR5,32,5600,2,,,,,,,,,,,,,,,seed
+storage,Samsung,990 Pro 1TB,9990,,,,,,,,,,,,,,,,,,,,1000,,,NVMe,7450,6900,,,,,,,,,,,,seed
+storage,Samsung,990 Pro 2TB,17490,,,,,,,,,,,,,,,,,,,,2000,,,NVMe,7450,6900,,,,,,,,,,,,seed
+storage,Crucial,P3 Plus 1TB,5190,,,,,,,,,,,,,,,,,,,,1000,,,NVMe,5000,4200,,,,,,,,,,,,seed
+storage,Kingston,NV2 1TB,4690,,,,,,,,,,,,,,,,,,,,1000,,,NVMe,3500,2100,,,,,,,,,,,,seed
+storage,Crucial,T500 2TB,14490,,,,,,,,,,,,,,,,,,,,2000,,,NVMe,7400,7000,,,,,,,,,,,,seed
+storage,WD,Blue SA510 1TB,5790,,,,,,,,,,,,,,,,,,,,1000,,,SATA,560,520,,,,,,,,,,,,seed
+storage,Seagate,BarraCuda 2TB,5190,,,,,,,,,,,,,,,,,,,,2000,,,SATA,220,220,,,,,,,,,,,,seed
+psu,Corsair,CV550,3690,,,,,,,,,,,,,,,,,,,,,,,,,,550,80+ Bronze,Non,"{""24pin"": 1, ""8pin_cpu"": 1, ""pcie_8pin"": 2}",,,,,,,,seed
+psu,Cooler Master,MWE 650 Bronze V2,4790,,,,,,,,,,,,,,,,,,,,,,,,,,650,80+ Bronze,Non,"{""24pin"": 1, ""8pin_cpu"": 1, ""pcie_8pin"": 2}",,,,,,,,seed
+psu,MSI,MAG A750GL PCIE5,7490,,,,,,,,,,,,,,,,,,,,,,,,,,750,80+ Gold,Full,"{""24pin"": 1, ""8pin_cpu"": 2, ""pcie_8pin"": 3, ""12vhpwr"": 1}",,,,,,,,seed
+psu,Corsair,RM850e,10490,,,,,,,,,,,,,,,,,,,,,,,,,,850,80+ Gold,Full,"{""24pin"": 1, ""8pin_cpu"": 2, ""pcie_8pin"": 4, ""12vhpwr"": 1}",,,,,,,,seed
+psu,Corsair,RM1000e,14490,,,,,,,,,,,,,,,,,,,,,,,,,,1000,80+ Gold,Full,"{""24pin"": 1, ""8pin_cpu"": 2, ""pcie_8pin"": 5, ""12vhpwr"": 1}",,,,,,,,seed
+case,DeepCool,CC560,4590,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,ATX/M-ATX/Mini-ITX,370,163,,,,,seed
+case,MSI,MAG FORGE 100R,4490,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,ATX/M-ATX/Mini-ITX,330,160,,,,,seed
+case,Montech,Air 903 Max,6490,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,ATX/M-ATX/Mini-ITX,400,185,,,,,seed
+case,Fractal Design,Pop Air,7490,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,ATX/M-ATX/Mini-ITX,405,170,,,,,seed
+case,NZXT,H5 Flow,8490,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,ATX/M-ATX/Mini-ITX,365,165,,,,,seed
+case,Lian Li,Lancool 216,8990,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,ATX/M-ATX/Mini-ITX,392,180,,,,,seed
+cooler,DeepCool,AG400,1790,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,air,"AM5, AM4, LGA1700, LGA1200",150,200,seed
+cooler,Cooler Master,Hyper 212 Black,2490,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,air,"AM5, AM4, LGA1700, LGA1200",159,150,seed
+cooler,Thermalright,Peerless Assassin 120 SE,3290,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,air,"AM5, AM4, LGA1700, LGA1200",155,245,seed
+cooler,DeepCool,LT520,7990,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,aio,"AM5, AM4, LGA1700",,260,seed
+cooler,Arctic,Liquid Freezer III 240,8490,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,aio,"AM5, AM4, LGA1700",,280,seed
+cooler,Noctua,NH-D15,10490,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,air,"AM5, AM4, LGA1700, LGA1200",165,250,seed
+cooler,NZXT,Kraken Elite 360,21990,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,aio,"AM5, AM4, LGA1700",,300,seed

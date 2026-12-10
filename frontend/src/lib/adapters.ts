@@ -1,4 +1,4 @@
-import { Cpu, Headphones, Monitor, Smartphone, Speaker, Tv } from 'lucide-react';
+import { Cpu, Headphones, Keyboard, Laptop, Monitor, Mouse, Smartphone, Speaker, Tv } from 'lucide-react';
 import type { LucideIcon } from 'lucide-react';
 import type { RecommendationItem } from '@/types/advisor';
 
@@ -13,11 +13,12 @@ export interface RecommendationResultFromAPI {
   why: string;
 }
 
-export type Category = 'pc' | 'smartphone' | 'monitor' | 'headphone' | 'speaker' | 'tv';
+export type Category = 'pc' | 'smartphone' | 'monitor' | 'headphone' | 'speaker' | 'tv' | 'laptop' | 'keyboard' | 'mouse';
 
 const ICONS: Record<Category, LucideIcon> = {
   pc: Cpu, smartphone: Smartphone, monitor: Monitor,
   headphone: Headphones, speaker: Speaker, tv: Tv,
+  laptop: Laptop, keyboard: Keyboard, mouse: Mouse,
 };
 
 const TONES: Record<Category, string> = {
@@ -27,6 +28,9 @@ const TONES: Record<Category, string> = {
   headphone: 'from-blue-500/25 to-transparent',
   speaker: 'from-purple-500/25 to-transparent',
   tv: 'from-indigo-500/25 to-transparent',
+  laptop: 'from-sky-500/25 to-transparent',
+  keyboard: 'from-teal-500/25 to-transparent',
+  mouse: 'from-rose-500/25 to-transparent',
 };
 
 export function adaptRecommendation(r: RecommendationResultFromAPI, category: Category): RecommendationItem {

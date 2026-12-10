@@ -33,23 +33,23 @@ from app.services.recommendation import engine as rec_engine
 logger = logging.getLogger(__name__)
 
 
-ALL_CATEGORIES = ["pc", "monitor", "headphone", "speaker", "tv"]
-CONSUMER_CATEGORIES = ["monitor", "headphone", "speaker", "tv"]
-UNSUPPORTED_CATEGORIES = ["keyboard", "mouse"]
+ALL_CATEGORIES = ["pc", "monitor", "keyboard", "mouse", "headphone", "speaker", "tv"]
+CONSUMER_CATEGORIES = ["monitor", "keyboard", "mouse", "headphone", "speaker", "tv"]
+UNSUPPORTED_CATEGORIES: list[str] = []
 
 
 SETUP_PROFILES: dict[str, dict[str, float]] = {
-    "gaming":        {"pc": 0.55, "monitor": 0.16, "headphone": 0.06, "speaker": 0.05, "tv": 0.18},
-    "streaming":     {"pc": 0.50, "monitor": 0.16, "headphone": 0.07, "speaker": 0.05, "tv": 0.22},
-    "ai/ml":         {"pc": 0.72, "monitor": 0.10, "headphone": 0.04, "speaker": 0.04, "tv": 0.10},
-    "video editing": {"pc": 0.68, "monitor": 0.14, "headphone": 0.05, "speaker": 0.05, "tv": 0.08},
-    "programming":   {"pc": 0.60, "monitor": 0.20, "headphone": 0.06, "speaker": 0.06, "tv": 0.08},
-    "office":        {"pc": 0.55, "monitor": 0.20, "headphone": 0.05, "speaker": 0.05, "tv": 0.15},
-    "general":       {"pc": 0.55, "monitor": 0.16, "headphone": 0.07, "speaker": 0.05, "tv": 0.17},
-    "default":       {"pc": 0.55, "monitor": 0.16, "headphone": 0.07, "speaker": 0.05, "tv": 0.17},
+    "gaming":        {"pc": 0.52, "monitor": 0.16, "keyboard": 0.04, "mouse": 0.03, "headphone": 0.06, "speaker": 0.04, "tv": 0.15},
+    "streaming":     {"pc": 0.48, "monitor": 0.16, "keyboard": 0.04, "mouse": 0.03, "headphone": 0.07, "speaker": 0.04, "tv": 0.18},
+    "ai/ml":         {"pc": 0.70, "monitor": 0.10, "keyboard": 0.04, "mouse": 0.03, "headphone": 0.04, "speaker": 0.03, "tv": 0.06},
+    "video editing": {"pc": 0.65, "monitor": 0.14, "keyboard": 0.05, "mouse": 0.03, "headphone": 0.05, "speaker": 0.03, "tv": 0.05},
+    "programming":   {"pc": 0.56, "monitor": 0.20, "keyboard": 0.07, "mouse": 0.04, "headphone": 0.06, "speaker": 0.03, "tv": 0.04},
+    "office":        {"pc": 0.52, "monitor": 0.20, "keyboard": 0.06, "mouse": 0.04, "headphone": 0.05, "speaker": 0.03, "tv": 0.10},
+    "general":       {"pc": 0.52, "monitor": 0.16, "keyboard": 0.05, "mouse": 0.04, "headphone": 0.07, "speaker": 0.04, "tv": 0.12},
+    "default":       {"pc": 0.52, "monitor": 0.16, "keyboard": 0.05, "mouse": 0.04, "headphone": 0.07, "speaker": 0.04, "tv": 0.12},
 }
 
-MINIMUM_PROFILE = {"pc": 0.80, "monitor": 0.20, "headphone": 0.0, "speaker": 0.0, "tv": 0.0}
+MINIMUM_PROFILE = {"pc": 0.80, "monitor": 0.20, "keyboard": 0.0, "mouse": 0.0, "headphone": 0.0, "speaker": 0.0, "tv": 0.0}
 
 MODE_TO_OPTIMIZER_MODE = {
     "balanced": "balanced",
@@ -59,14 +59,14 @@ MODE_TO_OPTIMIZER_MODE = {
 }
 
 TOPUP_PRIORITY: dict[str, list[str]] = {
-    "gaming":        ["pc", "monitor", "tv", "headphone", "speaker"],
-    "streaming":     ["pc", "tv", "monitor", "headphone", "speaker"],
-    "ai/ml":         ["pc", "monitor", "headphone", "speaker", "tv"],
-    "video editing": ["pc", "monitor", "headphone", "speaker", "tv"],
-    "programming":   ["pc", "monitor", "headphone", "speaker", "tv"],
-    "office":        ["pc", "monitor", "tv", "headphone", "speaker"],
-    "general":       ["pc", "monitor", "tv", "headphone", "speaker"],
-    "default":       ["pc", "monitor", "tv", "headphone", "speaker"],
+    "gaming":        ["pc", "monitor", "tv", "headphone", "keyboard", "mouse", "speaker"],
+    "streaming":     ["pc", "tv", "monitor", "headphone", "keyboard", "mouse", "speaker"],
+    "ai/ml":         ["pc", "monitor", "headphone", "keyboard", "mouse", "speaker", "tv"],
+    "video editing": ["pc", "monitor", "headphone", "keyboard", "mouse", "speaker", "tv"],
+    "programming":   ["pc", "monitor", "keyboard", "mouse", "headphone", "speaker", "tv"],
+    "office":        ["pc", "monitor", "tv", "keyboard", "mouse", "headphone", "speaker"],
+    "general":       ["pc", "monitor", "tv", "headphone", "keyboard", "mouse", "speaker"],
+    "default":       ["pc", "monitor", "tv", "headphone", "keyboard", "mouse", "speaker"],
 }
 
 MIN_REMAINING_FOR_TOPUP_PCT = Decimal("0.05")
@@ -388,7 +388,7 @@ class SetupBuilder:
                 "raw_category_budgets_inr": {c: str(v) for c, v in cat_budgets.items()},
                 "topup": topup_meta,
                 "unsupported_categories": UNSUPPORTED_CATEGORIES,
-                "note": "Keyboard and Mouse are listed in the project brief but are not present in the Phase 9 schema; they are omitted from this build.",
+                "note": "All setup categories in the project brief are supported, including keyboard and mouse.",
             },
         )
 

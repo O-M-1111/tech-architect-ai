@@ -1,6 +1,8 @@
+import { useState } from 'react';
 import { ArrowUpRight } from 'lucide-react';
 import { Badge } from '@/components/ui/Badge';
 import { ProgressBar } from '@/components/ui/ProgressBar';
+import { ProductDetailModal } from '@/components/product/ProductDetailModal';
 import { cn } from '@/utils/cn';
 import type { LucideIcon } from 'lucide-react';
 
@@ -26,6 +28,7 @@ const formatINR = (n: number) =>
 
 export function ProductCard({ product, className }: ProductCardProps) {
   const Icon = product.icon;
+  const [open, setOpen] = useState(false);
   return (
     <article
       className={cn(
@@ -54,12 +57,14 @@ export function ProductCard({ product, className }: ProductCardProps) {
         </div>
         <button
           type="button"
+          onClick={() => setOpen(true)}
           className="mt-4 inline-flex items-center justify-between rounded-xl border border-white/5 bg-white/[0.03] px-3 py-2 text-xs font-semibold text-fg-muted transition group-hover:border-accent-primary/30 group-hover:bg-accent-primary/10 group-hover:text-fg-primary"
         >
           View Details
           <ArrowUpRight size={14} className="text-fg-muted transition group-hover:text-accent-secondary" />
         </button>
       </div>
+      <ProductDetailModal productId={open ? Number(product.id) : null} onClose={() => setOpen(false)} />
     </article>
   );
 }

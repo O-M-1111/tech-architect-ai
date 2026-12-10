@@ -1,0 +1,14 @@
+brand,model,price_inr,release_year,sensor,max_dpi,polling_hz,shape,buttons,weight_g,connectivity,battery_h,rgb,scores_json,source
+Logitech,G Pro X Superlight 2,13995,2023,HERO 2,32000,2000,Ambidextrous,5,60,2.4GHz + Wired,95,false,"{""tracking"": 97, ""ergonomics"": 90, ""build"": 92, ""features"": 80, ""value"": 78}",seed
+Razer,Viper V3 Pro,15999,2024,Focus Pro 35K Gen 2,35000,8000,Ambidextrous,5,54,2.4GHz + Wired,95,false,"{""tracking"": 98, ""ergonomics"": 90, ""build"": 93, ""features"": 84, ""value"": 76}",seed
+Razer,DeathAdder V3 Pro,14999,2022,Focus Pro 30K,30000,1000,Right-handed ergonomic,5,63,2.4GHz + Wired,90,false,"{""tracking"": 96, ""ergonomics"": 95, ""build"": 92, ""features"": 82, ""value"": 78}",seed
+Logitech,G502 X Plus,13495,2022,HERO 25K,25600,1000,Right-handed,13,106,2.4GHz + Wired,120,true,"{""tracking"": 92, ""ergonomics"": 88, ""build"": 90, ""features"": 95, ""value"": 80}",seed
+Razer,Basilisk V3,5999,2021,Focus+,26000,1000,Right-handed ergonomic,11,101,Wired,,true,"{""tracking"": 90, ""ergonomics"": 90, ""build"": 88, ""features"": 94, ""value"": 88}",seed
+Logitech,G304 Lightspeed,3495,2018,HERO 12K,12000,1000,Ambidextrous,6,99,2.4GHz,250,false,"{""tracking"": 86, ""ergonomics"": 84, ""build"": 82, ""features"": 70, ""value"": 94}",seed
+HyperX,Pulsefire Haste 2,4999,2023,HyperX 26K,26000,1000,Ambidextrous,6,53,Wired,,true,"{""tracking"": 88, ""ergonomics"": 86, ""build"": 84, ""features"": 76, ""value"": 90}",seed
+SteelSeries,Aerox 3 Wireless,7999,2022,TrueMove Air,18000,1000,Ambidextrous,6,68,2.4GHz + Bluetooth,200,true,"{""tracking"": 88, ""ergonomics"": 84, ""build"": 84, ""features"": 82, ""value"": 84}",seed
+Corsair,Harpoon RGB Wireless,4499,2019,Optical 10K,10000,1000,Right-handed,6,99,2.4GHz + Bluetooth,60,true,"{""tracking"": 80, ""ergonomics"": 82, ""build"": 80, ""features"": 76, ""value"": 88}",seed
+Zowie,EC2-CW,12999,2023,PixArt 3370,3200,1000,Right-handed ergonomic,5,77,2.4GHz,70,false,"{""tracking"": 92, ""ergonomics"": 96, ""build"": 90, ""features"": 60, ""value"": 74}",seed
+Logitech,MX Master 3S,9995,2022,Darkfield 8K,8000,125,Right-handed ergonomic,7,141,Bluetooth + Logi Bolt,1680,false,"{""tracking"": 78, ""ergonomics"": 97, ""build"": 94, ""features"": 96, ""value"": 82}",seed
+Razer,Cobra Pro,8999,2023,Focus Pro 30K,30000,1000,Right-handed,8,77,2.4GHz + Bluetooth,100,true,"{""tracking"": 90, ""ergonomics"": 84, ""build"": 86, ""features"": 88, ""value"": 84}",seed
+ASUS,ROG Harpe Ace Aim Lab,10999,2023,AimPoint 36K,36000,1000,Ambidextrous,5,54,2.4GHz + Bluetooth + Wired,90,false,"{""tracking"": 94, ""ergonomics"": 88, ""build"": 90, ""features"": 82, ""value"": 80}",seed

@@ -4,3 +4,15 @@ Razer,BlackShark V2,8499,2023,Wired,50,false,0,THX Spatial,40,88,262,12Hz-28kHz,
 JBL,Tune 770NC,7999,2023,Wireless,40,true,70,AAC/SBC,180,76,220,20Hz-20kHz,"{""gaming"":72,""music"":86,""anc"":82,""mic"":76,""comfort"":88}",seed
 HyperX,Cloud III,8990,2023,Wired,53,false,0,DTS Spatial,35,90,320,10Hz-21kHz,"{""gaming"":92,""music"":80,""anc"":25,""mic"":90,""comfort"":94}",seed
 Sony,WH-1000XM5,29990,2022,Wireless,30,true,30,LDAC/AAC/SBC,140,84,250,4Hz-40kHz,"{""gaming"":82,""music"":94,""anc"":96,""mic"":88,""comfort"":94}",seed
+Soundcore,Q20i,3990,2023,Wireless,40,true,40,AAC/SBC,180,70,240,20Hz-20kHz,"{""gaming"": 68, ""music"": 74, ""anc"": 72, ""mic"": 70, ""comfort"": 80, ""value"": 95}",seed
+Soundcore,Space One,8990,2023,Wireless,40,true,40,LDAC/AAC/SBC,160,78,260,20Hz-40kHz,"{""gaming"": 72, ""music"": 82, ""anc"": 84, ""mic"": 78, ""comfort"": 86, ""value"": 90}",seed
+Sennheiser,HD 450BT,7990,2020,Wireless,32,true,30,aptX/AAC/SBC,150,76,234,18Hz-22kHz,"{""gaming"": 72, ""music"": 84, ""anc"": 76, ""mic"": 76, ""comfort"": 84, ""value"": 86}",seed
+JBL,Live 770NC,9990,2023,Wireless,40,true,50,AAC/SBC,170,76,250,20Hz-20kHz,"{""gaming"": 72, ""music"": 84, ""anc"": 82, ""mic"": 76, ""comfort"": 86, ""value"": 86}",seed
+Sony,WH-1000XM4,22990,2020,Wireless,30,true,30,LDAC/AAC/SBC,140,82,254,4Hz-40kHz,"{""gaming"": 80, ""music"": 92, ""anc"": 92, ""mic"": 82, ""comfort"": 92, ""value"": 84}",seed
+Sennheiser,Momentum 4,24990,2022,Wireless,42,true,60,aptX Adaptive/AAC/SBC,130,82,293,6Hz-22kHz,"{""gaming"": 78, ""music"": 94, ""anc"": 86, ""mic"": 82, ""comfort"": 90, ""value"": 82}",seed
+Bose,QuietComfort,25900,2023,Wireless,,true,24,AAC/SBC,150,84,240,20Hz-20kHz,"{""gaming"": 76, ""music"": 88, ""anc"": 94, ""mic"": 84, ""comfort"": 94, ""value"": 78}",seed
+Bose,QuietComfort Ultra,29990,2023,Wireless,,true,24,aptX Adaptive/AAC/SBC,140,86,250,20Hz-20kHz,"{""gaming"": 78, ""music"": 93, ""anc"": 97, ""mic"": 86, ""comfort"": 95, ""value"": 74}",seed
+Sony,WH-1000XM6,39990,2025,Wireless,30,true,30,LDAC/AAC/SBC,120,88,254,4Hz-40kHz,"{""gaming"": 82, ""music"": 95, ""anc"": 97, ""mic"": 88, ""comfort"": 95, ""value"": 70}",seed
+Audio-Technica,ATH-M50x,11990,2014,Wired,45,false,,,5,,285,15Hz-28kHz,"{""gaming"": 76, ""music"": 90, ""anc"": 20, ""mic"": 10, ""comfort"": 82, ""value"": 84}",seed
+Razer,BlackShark V2 Pro (2023),16990,2023,Wireless,50,false,70,THX Spatial,25,90,320,12Hz-28kHz,"{""gaming"": 94, ""music"": 80, ""anc"": 25, ""mic"": 90, ""comfort"": 90, ""value"": 80}",seed
+HyperX,Cloud Alpha Wireless,14990,2022,Wireless,50,false,300,DTS Spatial,30,84,335,15Hz-21kHz,"{""gaming"": 90, ""music"": 82, ""anc"": 20, ""mic"": 84, ""comfort"": 90, ""value"": 84}",seed

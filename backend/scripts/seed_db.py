@@ -21,6 +21,7 @@ from app.models import (  # noqa: E402
     ProductCategory, Product, PCComponent,
     CPU, GPU, Motherboard, RAMKit, StorageDevice, PSU, Case, Cooler,
     Smartphone, Monitor, Headphone, Speaker, TV,
+    Laptop, Keyboard, Mouse,
     CompatibilityRule, Benchmark,
 )
 
@@ -36,6 +37,9 @@ CATEGORY_MAP = {
     "headphone": "Headphone",
     "speaker": "Speaker",
     "tv": "TV",
+    "laptop": "Laptop",
+    "keyboard": "Keyboard",
+    "mouse": "Mouse",
 }
 
 
@@ -235,6 +239,8 @@ def _load_consumer(db, pipeline, path, slug, model_cls, mapper):
     def handler(row: dict) -> None:
         require_fields(row, ["brand", "model", "price_inr"])
         price = to_float(row["price_inr"])
+        if price is None:
+            raise ValueError("price_inr not numeric")
         product = upsert_product(
             db, category_id=cat.id,
             brand=title_brand(row["brand"]), model=row["model"], price=price,
@@ -332,6 +338,57 @@ def load_tvs(db, pipeline, path):
     })
 
 
+def load_laptops(db, pipeline, path):
+    _load_consumer(db, pipeline, path, "laptop", Laptop, lambda r: {
+        "cpu": r["cpu"],
+        "gpu": r.get("gpu") or None,
+        "dedicated_gpu": r.get("dedicated_gpu", "false").lower() == "true",
+        "ram_gb": to_int(r["ram_gb"]),
+        "ram_type": r["ram_type"],
+        "storage_gb": to_int(r["storage_gb"]),
+        "display_in": to_float(r["display_in"]),
+        "resolution": r["resolution"],
+        "refresh_hz": to_int(r["refresh_hz"]),
+        "panel": r.get("panel") or None,
+        "battery_wh": to_float(r["battery_wh"]),
+        "weight_kg": to_float(r["weight_kg"]),
+        "os": r["os"],
+        "scores_json": r.get("scores_json"),
+    })
+
+
+def load_keyboards(db, pipeline, path):
+    _load_consumer(db, pipeline, path, "keyboard", Keyboard, lambda r: {
+        "type": r["type"],
+        "layout": r["layout"],
+        "switches": r.get("switches") or None,
+        "hot_swappable": r.get("hot_swappable", "false").lower() == "true",
+        "actuation_force_g": to_float(r.get("actuation_force_g")),
+        "key_rollover": r["key_rollover"],
+        "connectivity": r["connectivity"],
+        "rgb": r.get("rgb", "false").lower() == "true",
+        "wrist_rest": r.get("wrist_rest", "false").lower() == "true",
+        "battery_h": to_int(r.get("battery_h")),
+        "weight_g": to_int(r.get("weight_g")),
+        "scores_json": r.get("scores_json"),
+    })
+
+
+def load_mice(db, pipeline, path):
+    _load_consumer(db, pipeline, path, "mouse", Mouse, lambda r: {
+        "sensor": r["sensor"],
+        "max_dpi": to_int(r["max_dpi"]),
+        "polling_hz": to_int(r["polling_hz"]),
+        "shape": r["shape"],
+        "buttons": to_int(r["buttons"]),
+        "weight_g": to_int(r["weight_g"]),
+        "connectivity": r["connectivity"],
+        "battery_h": to_int(r.get("battery_h")),
+        "rgb": r.get("rgb", "false").lower() == "true",
+        "scores_json": r.get("scores_json"),
+    })
+
+
 def load_compatibility_rules(db, pipeline, path):
     def handler(row):
         require_fields(row, ["rule_key", "component_a_type", "component_b_type", "rule_type", "expression", "explanation_template"])
@@ -392,6 +449,9 @@ def main() -> None:
         ("headphones.csv",    lambda p: load_headphones(db, p, RAW / "headphones.csv")),
         ("speakers.csv",      lambda p: load_speakers(db, p, RAW / "speakers.csv")),
         ("tvs.csv",           lambda p: load_tvs(db, p, RAW / "tvs.csv")),
+        ("laptops.csv",       lambda p: load_laptops(db, p, RAW / "laptops.csv")),
+        ("keyboards.csv",     lambda p: load_keyboards(db, p, RAW / "keyboards.csv")),
+        ("mice.csv",          lambda p: load_mice(db, p, RAW / "mice.csv")),
         ("compatibility_rules.csv", lambda p: load_compatibility_rules(db, p, RAW / "compatibility_rules.csv")),
         ("benchmarks.csv",    lambda p: load_benchmarks(db, p, RAW / "benchmarks.csv")),
     ]

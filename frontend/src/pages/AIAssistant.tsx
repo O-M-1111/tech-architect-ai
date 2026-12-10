@@ -104,7 +104,7 @@ function AnswerCard({ answer }: { answer: AssistantAnswer }) {
     <div className="glass-card space-y-4 p-4">
       <div className="flex flex-wrap items-center gap-2">
         <Badge tone={answer.llm_used ? 'accent' : 'neutral'}>
-          {answer.llm_used ? `LLM ? ${answer.llm_model}` : 'Factual (no LLM key)'}
+          {answer.llm_used ? `LLM · ${answer.llm_model}` : 'Factual (no LLM key)'}
         </Badge>
         <Badge tone="neutral">Intent: {answer.intent}</Badge>
         {answer.llm_error && <span className="text-[10px] text-amber-300">{answer.llm_error}</span>}
@@ -129,7 +129,7 @@ function AnswerCard({ answer }: { answer: AssistantAnswer }) {
           <ul className="mt-2 space-y-2">
             {answer.knowledge.map((k) => (
               <li key={k.doc_id}>
-                <div className="text-[11px] font-semibold text-fg-primary">{k.doc_title}{k.heading ? ` ? ${k.heading}` : ''}</div>
+                <div className="text-[11px] font-semibold text-fg-primary">{k.doc_title}{k.heading ? ` · ${k.heading}` : ''}</div>
                 <p className="mt-0.5 text-fg-muted">{k.text.slice(0, 280)}{k.text.length > 280 ? '...' : ''}</p>
               </li>
             ))}

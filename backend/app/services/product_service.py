@@ -5,8 +5,9 @@ from sqlalchemy.orm import Session, joinedload
 
 from app.core.errors import NotFoundError
 from app.models import (
-    CPU, Case, Cooler, GPU, Headphone, Monitor, Motherboard, PCComponent, PSU,
-    Product, ProductCategory, RAMKit, Smartphone, Speaker, StorageDevice, TV,
+    CPU, Case, Cooler, GPU, Headphone, Keyboard, Laptop, Monitor, Motherboard,
+    Mouse, PCComponent, PSU, Product, ProductCategory, RAMKit, Smartphone,
+    Speaker, StorageDevice, TV,
 )
 
 
@@ -27,6 +28,9 @@ SPEC_TABLE_BY_CATEGORY_SLUG = {
     "headphone": Headphone,
     "speaker": Speaker,
     "tv": TV,
+    "laptop": Laptop,
+    "keyboard": Keyboard,
+    "mouse": Mouse,
 }
 
 
@@ -41,6 +45,7 @@ def list_products(
     *,
     category_slug: str | None,
     brand: str | None,
+    search: str | None = None,
     price_min: Decimal | None,
     price_max: Decimal | None,
     limit: int,
@@ -60,6 +65,13 @@ def list_products(
     if brand:
         stmt = stmt.where(Product.brand == brand)
         count_stmt = count_stmt.where(Product.brand == brand)
+
+    if search:
+        escaped = search.strip().replace("\\", "\\\\").replace("%", "\\%").replace("_", "\\_")
+        pattern = f"%{escaped}%"
+        cond = Product.brand.ilike(pattern, escape="\\") | Product.model.ilike(pattern, escape="\\")
+        stmt = stmt.where(cond)
+        count_stmt = count_stmt.where(cond)
 
     if price_min is not None:
         stmt = stmt.where(Product.price_inr >= price_min)

@@ -1,6 +1,17 @@
 brand,model,price_inr,release_year,size_in,resolution,panel,refresh_hz,brightness_nits,hdr_formats,hdmi_2_1,vrr,allm,dolby_vision,dolby_atmos,smart_os,scores_json,source
-LG,OLED C3 55",129990,2023,55,4K,OLED,120,850,Dolby Vision IQ/HLG,true,true,true,true,true,webOS,"{""gaming"":96,""movie"":97,""sports"":90,""value"":84}",seed
-Samsung,QLED Q70C 55",84990,2023,55,4K,QLED,120,500,HDR10+/HLG,true,true,true,false,true,Tizen,"{""gaming"":88,""movie"":86,""sports"":88,""value"":90}",seed
-Sony,Bravia X90L 55",99990,2023,55,4K,LED,120,700,Dolby Vision/HDR10,true,true,true,true,true,Google TV,"{""gaming"":84,""movie"":94,""sports"":92,""value"":86}",seed
-TCL,QM8 55",64990,2023,55,4K,Mini-LED,120,1200,Dolby Vision IQ/HDR10+,true,true,true,true,true,Google TV,"{""gaming"":82,""movie"":84,""sports"":86,""value"":92}",seed
-Samsung,OLED S90C 65",219990,2023,65,4K,OLED,144,1000,HDR10+/HLG,true,true,true,false,true,Tizen,"{""gaming"":98,""movie"":96,""sports"":92,""value"":78}",seed
+LG,"OLED C3 55""",129990,2023,55,4K,OLED,120,850,Dolby Vision IQ/HLG,true,true,true,true,true,webOS,"{""gaming"":96,""movie"":97,""sports"":90,""value"":84}",seed
+Samsung,"QLED Q70C 55""",84990,2023,55,4K,QLED,120,500,HDR10+/HLG,true,true,true,false,true,Tizen,"{""gaming"":88,""movie"":86,""sports"":88,""value"":90}",seed
+Sony,"Bravia X90L 55""",99990,2023,55,4K,LED,120,700,Dolby Vision/HDR10,true,true,true,true,true,Google TV,"{""gaming"":84,""movie"":94,""sports"":92,""value"":86}",seed
+TCL,"C845 55""",64990,2023,55,4K,Mini-LED,144,1200,Dolby Vision IQ/HDR10+,true,true,true,true,true,Google TV,"{""gaming"":82,""movie"":84,""sports"":86,""value"":92}",seed
+Samsung,"OLED S90C 65""",219990,2023,65,4K,OLED,144,1000,HDR10+/HLG,true,true,true,false,true,Tizen,"{""gaming"":98,""movie"":96,""sports"":92,""value"":78}",seed
+LG,"OLED C4 55""",134990,2024,55,4K,OLED,144,1000,Dolby Vision IQ/HLG,true,true,true,true,true,webOS,"{""gaming"": 97, ""movie"": 97, ""sports"": 90, ""value"": 82}",seed
+Samsung,"OLED S90D 55""",124990,2024,55,4K,OLED,144,1000,HDR10+/HLG,true,true,true,,true,Tizen,"{""gaming"": 97, ""movie"": 95, ""sports"": 92, ""value"": 84}",seed
+Sony,"Bravia 7 55""",129990,2024,55,4K,Mini-LED,120,1200,Dolby Vision/HDR10,true,true,true,true,true,Google TV,"{""gaming"": 86, ""movie"": 95, ""sports"": 92, ""value"": 80}",seed
+Hisense,"U7N 55""",54990,2024,55,4K,Mini-LED,144,1500,Dolby Vision IQ/HDR10+,true,true,true,true,true,Google TV,"{""gaming"": 88, ""movie"": 88, ""sports"": 88, ""value"": 92}",seed
+TCL,"C755 55""",47990,2024,55,4K,Mini-LED,144,1000,Dolby Vision IQ/HDR10+,true,true,true,true,true,Google TV,"{""gaming"": 86, ""movie"": 86, ""sports"": 86, ""value"": 92}",seed
+Xiaomi,"TV X Pro 55""",42990,2024,55,4K,LED,120,450,Dolby Vision/HDR10+,true,true,true,true,true,Google TV,"{""gaming"": 80, ""movie"": 80, ""sports"": 80, ""value"": 90}",seed
+LG,"QNED80T 55""",64990,2024,55,4K,QNED,120,500,HDR10/HLG,true,true,true,,true,webOS,"{""gaming"": 84, ""movie"": 82, ""sports"": 86, ""value"": 84}",seed
+Samsung,"Crystal DU7700 55""",38990,2024,55,4K,LED,60,300,HDR10+/HLG,,,true,,true,Tizen,"{""gaming"": 62, ""movie"": 76, ""sports"": 74, ""value"": 88}",seed
+Vu,"GloLED 55""",32990,2023,55,4K,LED,60,400,Dolby Vision/HDR10,,,true,true,true,Google TV,"{""gaming"": 60, ""movie"": 76, ""sports"": 72, ""value"": 88}",seed
+Sony,"Bravia X74L 55""",52990,2023,55,4K,LED,60,350,HDR10/HLG,,,true,,true,Google TV,"{""gaming"": 62, ""movie"": 82, ""sports"": 80, ""value"": 80}",seed
+LG,"OLED G4 65""",249990,2024,65,4K,OLED,144,1500,Dolby Vision IQ/HLG,true,true,true,true,true,webOS,"{""gaming"": 98, ""movie"": 98, ""sports"": 92, ""value"": 72}",seed

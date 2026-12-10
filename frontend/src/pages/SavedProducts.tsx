@@ -50,7 +50,7 @@ export function SavedProducts() {
               <li key={s.id} className="glass-card flex items-center justify-between gap-3 p-4">
                 <div>
                   <div className="font-display text-sm font-semibold">{s.brand} {s.model}</div>
-                  <div className="text-xs text-fg-muted">{s.category_slug} ? Rs {Number(s.price_inr).toLocaleString('en-IN')}</div>
+                  <div className="text-xs text-fg-muted">{s.category_slug} · ₹{Number(s.price_inr).toLocaleString('en-IN')}</div>
                 </div>
                 <Button variant="ghost" size="sm" icon={<Trash2 size={14} />} onClick={() => removeSaved.mutate(s.product_id, { onSuccess: () => saved.refetch() })}>Remove</Button>
               </li>
@@ -74,7 +74,7 @@ export function SavedProducts() {
               <li key={b.id} className="glass-card flex items-center justify-between gap-3 p-4">
                 <div>
                   <div className="font-display text-sm font-semibold">{b.name}</div>
-                  <div className="text-xs text-fg-muted">{b.component_count} components ? Rs {Number(b.total_price_inr ?? 0).toLocaleString('en-IN')}</div>
+                  <div className="text-xs text-fg-muted">{b.component_count} components · ₹{Number(b.total_price_inr ?? 0).toLocaleString('en-IN')}</div>
                 </div>
                 <Button variant="ghost" size="sm" icon={<Trash2 size={14} />} onClick={() => removeBuild.mutate(b.id, { onSuccess: () => builds.refetch() })}>Delete</Button>
               </li>

@@ -1,0 +1,14 @@
+brand,model,price_inr,release_year,type,layout,switches,hot_swappable,actuation_force_g,key_rollover,connectivity,rgb,wrist_rest,battery_h,weight_g,scores_json,source
+Keychron,K2 V2,8999,2021,Mechanical,75%,Gateron Brown,true,45,N-key,Bluetooth + Wired,true,false,80,,"{""typing"": 88, ""gaming"": 80, ""build"": 84, ""features"": 82, ""value"": 88}",seed
+Keychron,K8 Pro,10999,2022,Mechanical,TKL,Gateron G Pro Brown,true,45,N-key,Bluetooth + Wired,true,false,80,,"{""typing"": 90, ""gaming"": 84, ""build"": 86, ""features"": 90, ""value"": 86}",seed
+Keychron,Q1 V2,15999,2022,Mechanical,75%,Gateron G Pro Brown,true,45,N-key,Wired,true,false,,,"{""typing"": 94, ""gaming"": 82, ""build"": 96, ""features"": 84, ""value"": 78}",seed
+Logitech,G915 TKL,18995,2020,Low-Profile Mechanical,TKL,GL Tactile,false,50,N-key,2.4GHz + Bluetooth + Wired,true,false,40,,"{""typing"": 86, ""gaming"": 90, ""build"": 92, ""features"": 88, ""value"": 78}",seed
+Logitech,MX Keys S,10995,2023,Membrane,Full-size,Perfect Stroke scissor,false,,6-key,Bluetooth + Logi Bolt,false,false,240,810,"{""typing"": 92, ""gaming"": 40, ""build"": 90, ""features"": 88, ""value"": 84}",seed
+Razer,BlackWidow V4 75%,15999,2023,Mechanical,75%,Razer Orange,true,45,N-key,Wired,true,true,,,"{""typing"": 88, ""gaming"": 90, ""build"": 88, ""features"": 86, ""value"": 80}",seed
+Razer,Huntsman V3 Pro TKL,21999,2023,Hall Effect,TKL,Razer Analog Optical Gen 2,false,,N-key,Wired,true,true,,,"{""typing"": 86, ""gaming"": 96, ""build"": 92, ""features"": 94, ""value"": 70}",seed
+Corsair,K70 RGB Pro,14999,2022,Mechanical,Full-size,Cherry MX Red,false,45,N-key,Wired,true,true,,,"{""typing"": 86, ""gaming"": 92, ""build"": 90, ""features"": 86, ""value"": 82}",seed
+SteelSeries,Apex Pro TKL (2023),18999,2023,Hall Effect,TKL,OmniPoint 2.0,false,,N-key,Wired,true,true,,,"{""typing"": 88, ""gaming"": 97, ""build"": 92, ""features"": 96, ""value"": 74}",seed
+Wooting,60HE,17999,2022,Hall Effect,60%,Lekker,true,,N-key,Wired,true,false,,,"{""typing"": 84, ""gaming"": 98, ""build"": 88, ""features"": 92, ""value"": 72}",seed
+HyperX,Alloy Origins Core,8999,2020,Mechanical,TKL,HyperX Red,false,45,N-key,Wired,true,false,,900,"{""typing"": 84, ""gaming"": 88, ""build"": 88, ""features"": 78, ""value"": 88}",seed
+Royal Kludge,RK84,5499,2021,Mechanical,75%,RK Brown,true,45,N-key,2.4GHz + Bluetooth + Wired,true,false,60,,"{""typing"": 80, ""gaming"": 78, ""build"": 74, ""features"": 80, ""value"": 94}",seed
+Aula,F75,5999,2024,Mechanical,75%,LEOBOG Graywood V3,true,40,N-key,2.4GHz + Bluetooth + Wired,true,false,60,,"{""typing"": 86, ""gaming"": 80, ""build"": 82, ""features"": 82, ""value"": 92}",seed

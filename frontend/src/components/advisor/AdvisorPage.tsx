@@ -13,6 +13,7 @@ import type { PreferenceField, PreferenceValues } from '@/types/advisor';
 interface AdvisorPageProps {
   category: Category;
   title: string;
+  plural?: string;
   icon: LucideIcon;
   fields: PreferenceField[];
   initialValues: PreferenceValues;
@@ -30,7 +31,7 @@ function toPrefs(values: PreferenceValues, usageKeyMap: Record<string, string>) 
   };
 }
 
-export function AdvisorPage({ category, title, icon: Icon, fields, initialValues, usageKeyMap }: AdvisorPageProps) {
+export function AdvisorPage({ category, title, plural, icon: Icon, fields, initialValues, usageKeyMap }: AdvisorPageProps) {
   const [values, setValues] = useState<PreferenceValues>(initialValues);
   const [applied, setApplied] = useState<PreferenceValues>(initialValues);
   const [updated, setUpdated] = useState(false);
@@ -49,12 +50,13 @@ export function AdvisorPage({ category, title, icon: Icon, fields, initialValues
   }, []);
 
   const subtitle = useMemo(() => {
-    const budget = `Rs ${Number(applied.budget).toLocaleString('en-IN')}`;
-    const usage = ((applied.usage as string[]) ?? []).join(' ? ') || 'General use';
-    return `Based on your preferences: ${budget} budget ? ${usage}`;
+    const budget = `₹${Number(applied.budget).toLocaleString('en-IN')}`;
+    const usage = ((applied.usage as string[]) ?? []).join(' · ') || 'General use';
+    return `${budget} budget · ${usage}`;
   }, [applied]);
 
   const adapted = (recommend.data?.results ?? []).map((r) => adaptRecommendation(r, category));
+  const noun = plural ?? `${title.replace(' Advisor', '')}s`;
 
   return (
     <div className="mx-auto max-w-7xl pb-12">
@@ -77,12 +79,12 @@ export function AdvisorPage({ category, title, icon: Icon, fields, initialValues
                 {title}
               </div>
               <h1 className="mt-2 font-display text-2xl font-bold tracking-tight md:text-3xl">
-                Best {title.replace(' Advisor', '')}s for You
+                Best {noun} for You
               </h1>
               <p className="mt-1 text-sm text-fg-muted">{subtitle}</p>
             </div>
             <Badge tone="neutral" className="mt-1 hidden sm:inline-flex opacity-70">
-              Live ? Weighted scoring
+              Live · Weighted scoring
             </Badge>
           </header>
 

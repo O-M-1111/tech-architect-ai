@@ -35,7 +35,7 @@ export function AISetupBuilder() {
         </div>
         <h1 className="mt-2 font-display text-2xl font-bold tracking-tight md:text-3xl">Build a complete setup</h1>
         <p className="mt-1 max-w-2xl text-sm text-fg-muted">
-          The engine allocates your budget across PC, monitor, headphones, speakers, and TV, then verifies cross-product compatibility.
+          The engine allocates your budget across PC, monitor, keyboard, mouse, headphones, speakers, and TV, then verifies cross-product compatibility.
         </p>
       </header>
 
@@ -44,7 +44,7 @@ export function AISetupBuilder() {
           <label className="text-xs font-semibold uppercase tracking-wider text-fg-muted">Total Budget</label>
           <div className="mt-2 flex items-baseline justify-between">
             <span className="font-display text-2xl font-semibold text-accent-secondary">{fmt(budget)}</span>
-            <span className="text-xs text-fg-muted">Rs 50,000 ? Rs 5,00,000</span>
+            <span className="text-xs text-fg-muted">₹50,000 – ₹5,00,000</span>
           </div>
           <Slider min={50000} max={500000} step={10000} value={budget} onChange={setBudget} className="mt-3" />
         </div>

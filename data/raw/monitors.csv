@@ -1,6 +1,16 @@
 brand,model,price_inr,release_year,size_in,resolution,panel,refresh_hz,response_ms,brightness_nits,hdr,srgb_pct,dci_p3_pct,adaptive_sync,ports_json,scores_json,source
-LG,UltraGear 27GP850,27999,2023,27,1440p,IPS,165,1.0,400,HDR400,99,98,"G-SYNC Compatible","{""hdmi"":2,""dp"":1,""usb_c"":0}","{""gaming"":92,""productivity"":86,""color"":84,""value"":90}",seed
+LG,UltraGear 27GP850,27999,2023,27,1440p,IPS,165,1.0,400,HDR400,99,98,G-SYNC Compatible,"{""hdmi"":2,""dp"":1,""usb_c"":0}","{""gaming"":92,""productivity"":86,""color"":84,""value"":90}",seed
 Acer,Nitro XV272U,26999,2023,27,1440p,IPS,170,1.0,400,HDR400,99,95,FreeSync Premium,"{""hdmi"":2,""dp"":1,""usb_c"":0}","{""gaming"":88,""productivity"":82,""color"":80,""value"":88}",seed
 Gigabyte,M27Q,28499,2023,27,1440p,IPS,170,1.0,350,HDR400,98,92,FreeSync Premium,"{""hdmi"":2,""dp"":1,""usb_c"":1}","{""gaming"":86,""productivity"":84,""color"":82,""value"":86}",seed
 MSI,G273QF,28999,2023,27,1440p,IPS,165,1.0,400,HDR400,98,90,FreeSync Premium,"{""hdmi"":2,""dp"":1,""usb_c"":0}","{""gaming"":84,""productivity"":80,""color"":78,""value"":82}",seed
 LG,OLED 27GR95QE,99999,2023,27,1440p,OLED,240,0.03,1000,HDR10,100,98,G-SYNC,"{""hdmi"":2,""dp"":1,""usb_c"":0}","{""gaming"":98,""productivity"":82,""color"":96,""value"":72}",seed
+AOC,24G2,10990,2020,24,1080p,IPS,144,1.0,250,,99,,FreeSync Premium,"{""hdmi"": 2, ""dp"": 1, ""usb_c"": 0}","{""gaming"": 80, ""productivity"": 70, ""color"": 74, ""value"": 92}",seed
+Acer,Nitro VG240Y M3,8990,2023,24,1080p,IPS,180,1.0,250,,99,,FreeSync Premium,"{""hdmi"": 2, ""dp"": 1, ""usb_c"": 0}","{""gaming"": 78, ""productivity"": 68, ""color"": 72, ""value"": 94}",seed
+LG,UltraGear 24GN650,12990,2021,24,1080p,IPS,144,1.0,350,HDR10,99,,FreeSync Premium,"{""hdmi"": 2, ""dp"": 1, ""usb_c"": 0}","{""gaming"": 82, ""productivity"": 72, ""color"": 76, ""value"": 88}",seed
+Samsung,Odyssey G5 S27CG55,18990,2024,27,1440p,VA,165,1.0,300,HDR10,95,,FreeSync Premium,"{""hdmi"": 1, ""dp"": 1, ""usb_c"": 0}","{""gaming"": 84, ""productivity"": 78, ""color"": 74, ""value"": 86}",seed
+Gigabyte,M28U,37990,2021,28,4K,IPS,144,1.0,350,HDR400,99,94,FreeSync Premium Pro,"{""hdmi"": 2, ""dp"": 1, ""usb_c"": 1}","{""gaming"": 88, ""productivity"": 90, ""color"": 86, ""value"": 84}",seed
+MSI,MAG 274UPF,39990,2023,27,4K,IPS,160,1.0,400,HDR400,99,90,FreeSync Premium,"{""hdmi"": 2, ""dp"": 1, ""usb_c"": 0}","{""gaming"": 88, ""productivity"": 88, ""color"": 82, ""value"": 82}",seed
+LG,UltraGear 32GR93U,54990,2023,32,4K,IPS,144,1.0,400,HDR400,99,95,G-SYNC Compatible,"{""hdmi"": 2, ""dp"": 1, ""usb_c"": 0}","{""gaming"": 90, ""productivity"": 90, ""color"": 86, ""value"": 78}",seed
+LG,UltraGear 34GN850,64990,2020,34,3440x1440,IPS,160,1.0,400,HDR400,99,98,G-SYNC Compatible,"{""hdmi"": 2, ""dp"": 1, ""usb_c"": 0}","{""gaming"": 90, ""productivity"": 88, ""color"": 88, ""value"": 74}",seed
+Dell,UltraSharp U2723QE,42990,2022,27,4K,IPS,60,5.0,400,HDR400,100,98,,"{""hdmi"": 1, ""dp"": 2, ""usb_c"": 1}","{""gaming"": 55, ""productivity"": 96, ""color"": 94, ""value"": 76}",seed
+BenQ,PD2705U,32990,2021,27,4K,IPS,60,5.0,350,HDR10,99,,,"{""hdmi"": 1, ""dp"": 1, ""usb_c"": 1}","{""gaming"": 55, ""productivity"": 92, ""color"": 92, ""value"": 80}",seed

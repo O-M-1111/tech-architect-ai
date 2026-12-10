@@ -107,7 +107,7 @@ function WizardView({ req, setReq, onGenerate, isGenerating, generateError }: {
             <div className="space-y-4">
               <div className="flex items-baseline justify-between">
                 <span className="font-display text-2xl font-semibold tracking-tight text-accent-secondary">{formatINR(req.budget)}</span>
-                <span className="text-xs text-fg-muted">{formatINR(BUDGET_MIN)} ? {formatINR(BUDGET_MAX)}</span>
+                <span className="text-xs text-fg-muted">{formatINR(BUDGET_MIN)} – {formatINR(BUDGET_MAX)}</span>
               </div>
               <Slider min={BUDGET_MIN} max={BUDGET_MAX} step={BUDGET_STEP} value={req.budget} onChange={(v) => update('budget', v)} />
             </div>
@@ -259,10 +259,10 @@ function ResultView({ requirements, optimize, onBack }: {
 
       <section className="grid grid-cols-2 gap-3 md:grid-cols-5">
         <Stat label="Total Price" value={formatINR(total)} hint={withinBudget ? 'Within Budget' : 'Over Budget'} tone={withinBudget ? 'success' : 'warning'} />
-        <Stat label="Performance Score" value={perf.data ? `${Math.round(perf.data.performance_score)}/100` : '?'} hint={perf.data?.tier ?? (perf.isPending ? 'Analyzing...' : 'Unavailable')} tone="default" />
-        <Stat label="Compatibility" value={balanced.compatibility_status} hint={`${balanced.compatibility_summary.pass} pass ? ${balanced.compatibility_summary.error} error`} tone={balanced.compatibility_status === 'PASS' ? 'success' : 'warning'} />
+        <Stat label="Performance Score" value={perf.data ? `${Math.round(perf.data.performance_score)}/100` : '—'} hint={perf.data?.tier ?? (perf.isPending ? 'Analyzing...' : 'Unavailable')} tone="default" />
+        <Stat label="Compatibility" value={balanced.compatibility_status} hint={`${balanced.compatibility_summary.pass} pass · ${balanced.compatibility_summary.error} error`} tone={balanced.compatibility_status === 'PASS' ? 'success' : 'warning'} />
         <Stat label="Power (est.)" value={`${estimatePower(balanced)}W`} hint="Sum of component TDP" tone="default" />
-        <Stat label="Bottleneck" value={bt.data?.verdict ?? '?'} hint={bt.data?.severity ?? 'Analyzing...'} tone={bt.data?.severity === 'none' ? 'success' : bt.data?.severity === 'major' ? 'danger' : 'warning'} />
+        <Stat label="Bottleneck" value={bt.data?.verdict ?? '—'} hint={bt.data?.severity ?? 'Analyzing...'} tone={bt.data?.severity === 'none' ? 'success' : bt.data?.severity === 'major' ? 'danger' : 'warning'} />
       </section>
 
       <div className="grid grid-cols-1 gap-6 lg:grid-cols-3">
@@ -345,7 +345,7 @@ function ResultView({ requirements, optimize, onBack }: {
                 <p className="mt-2 text-xs text-fg-muted">{b.rationale}</p>
                 <div className="mt-3 flex items-center gap-2 text-[11px] text-fg-muted">
                   <CheckCircle2 size={12} className="text-emerald-300" />
-                  {b.compatibility_status} ? perf {Math.round(b.performance_score)}
+                  {b.compatibility_status} · perf {Math.round(b.performance_score)}
                 </div>
               </div>
             ))}
